@@ -1,0 +1,36 @@
+═══════════════════════════════════════════════════
+         HASH COLLISION STATISTICS
+═══════════════════════════════════════════════════
+Total Algorithms: 4
+Unique Hashes:    4
+═══════════════════════════════════════════════════
+
+Hash #1: 09a3fc5b5e5251aa → 1 algorithm(s)
+  Rules/color:  [13, 13, 10]
+  Activation:   [14, 11, 11]
+  Movement:     36
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #2: 3ecf37d7fbf67cdd → 1 algorithm(s)
+  Rules/color:  [13, 14, 9]
+  Activation:   [14, 12, 10]
+  Movement:     36
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #3: 4b7c48c11352aed5 → 1 algorithm(s)
+  Rules/color:  [14, 10, 11]
+  Activation:   [15, 9, 11]
+  Movement:     35
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #4: 6cc9b5704352dda9 → 1 algorithm(s)
+  Rules/color:  [13, 10, 13]
+  Activation:   [14, 10, 12]
+  Movement:     36
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Generated: 2026-12-21 10:04:35

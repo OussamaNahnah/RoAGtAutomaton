@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Algorithm automata</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#182a39;font:16px/1.5 system-ui,sans-serif}
+main{width:min(980px,92%);margin:clamp(24px,6vh,64px) auto}
+h1{font-size:30px;letter-spacing:-.03em;margin:0 0 16px}
+#runs{display:flex;border-bottom:1px solid #dce3e8}
+button,input{font:inherit}
+button{background:white;border:0;border-bottom:3px solid transparent;padding:10px 20px;cursor:pointer;color:#526373;font-weight:600}
+button[aria-pressed=true]{color:#02675e;border-color:currentColor}
+button:hover,a:hover{background:#edf7f5}
+nav,header{display:flex;align-items:center;gap:12px 24px;flex-wrap:wrap}
+nav{padding:18px 0}
+a{color:#03675e;text-underline-offset:4px}
+nav a:first-child{font-weight:650}
+header{justify-content:space-between;margin:20px 0 16px}
+h2{font-size:20px;margin:0}
+small{color:#566777;font-weight:400;font-size:15px}
+input{border:1px solid #b7c5cf;border-radius:6px;padding:8px 12px;width:min(100%,240px)}
+details{border-top:1px solid #dce3e8}
+summary{cursor:pointer;padding:14px 4px;font-weight:600}
+summary::marker{color:#03675e}
+summary small{display:inline-block;margin-left:12px}
+summary:hover{background:#edf7f5}
+.algorithms{padding:0 0 16px;display:grid;grid-template-columns:repeat(auto-fill,minmax(138px,1fr));gap:8px}
+#links a{border:1px solid #dae3e7;padding:10px 4px;border-radius:6px;text-align:center;text-decoration:none;font-size:15px}
+#links a:hover{border-color:currentColor;text-decoration:underline}
+</style>
+</head>
+<body>
+<main>
+<h1>Algorithm automata</h1>
+<div id="runs" role="group" aria-label="Run"></div>
+<nav aria-label="Run resources"></nav>
+<header>
+<h2>Automata <small id="count" aria-live="polite"></small></h2>
+<input type="search" inputmode="numeric" placeholder="Find algorithm by ID" aria-label="Find algorithm by ID">
+</header>
+<div id="links"></div>
+</main>
+<script>
+// Each pair gives the activation level and number of consecutive algorithm IDs.
+const runs = [
+  ['A3','2026-12-21_10-04-25','A3',[[59,1],[60,1],[62,4],[63,4],[64,5],[65,5],[66,8],[67,9],[68,9],[69,15],[70,12],[71,9],[72,4]]],
+  ['A7','2026-12-21_10-05-10','a7',[[36,4],[37,8],[38,38],[39,78],[40,170],[41,171],[42,348],[43,361],[44,345],[45,315],[46,253],[47,148],[48,62],[49,21],[50,4]]],
+  ['C4','2026-12-18_16-54-37','',[[75,2],[77,12],[79,3],[81,15]]]
+];
+
+const tabs = document.querySelector('#runs');
+const resources = document.querySelector('nav');
+const search = document.querySelector('input');
+const links = document.querySelector('#links');
+const count = document.querySelector('#count');
+
+function link(path, label) {
+  const a = document.createElement('a');
+  a.href = path;
+  a.textContent = label;
+  a.target = '_blank';
+  a.rel = 'noopener';
+  return a;
+}
+
+function filter() {
+  const query = search.value.trim();
+  let visible = 0;
+  for (const group of links.children) {
+    const grid = group.querySelector('.algorithms');
+    let matches = 0;
+    for (const a of grid.children) {
+      a.hidden = !a.dataset.id.startsWith(query);
+      if (!a.hidden) matches++;
+    }
+    group.hidden = matches === 0;
+    if (query && group.dataset.previous === undefined) {
+      group.dataset.previous = String(group.open);
+    }
+    if (query) group.open = matches > 0;
+    else if (group.dataset.previous !== undefined) {
+      group.open = group.dataset.previous === 'true';
+      delete group.dataset.previous;
+    }
+    const label = matches === 1 ? 'algorithm' : 'algorithms';
+    group.querySelector('small').textContent = query
+      ? matches + ' matching ' + label
+      : matches + ' ' + label + ' · ' + group.dataset.range;
+    visible += matches;
+  }
+  count.textContent = visible ? visible.toLocaleString('en') : 'No matching algorithms';
+}
+
+function selectRun([name,time,suffix,groups]) {
+  for (const button of tabs.children) {
+    button.setAttribute('aria-pressed', button.textContent === name);
+  }
+  const base = `${name}/Execution_${time}${suffix}/`;
+  resources.replaceChildren(
+    link(base+'global_viewer.html','Global viewer'),
+    link(base+'parallel_rules_viewer.html','Parallel rules'),
+    link(base+'rules_viewer.html','Rules'),
+    link(base+'Goals/goals_simulator_v4_viewer.html','Simulation'),
+    link(base+'global_classification.html','Classification'),
+    link(base+'generation_'+time+'.log','Generation log')
+  );
+  search.value = '';
+  const list = document.createDocumentFragment();
+  let id = 0;
+  for (const [level,size] of groups) {
+    const group = document.createElement('details');
+    group.open = name !== 'A7';
+    group.dataset.range = size === 1 ? 'ID ' + (id+1) : `IDs ${id+1}–${id+size}`;
+    const summary = document.createElement('summary');
+    summary.textContent = 'Activation level ' + level;
+    summary.append(document.createElement('small'));
+    const grid = document.createElement('div');
+    grid.className = 'algorithms';
+    group.append(summary, grid);
+    list.append(group);
+    const folder = base + `Algos/${level}_contains_${size}/Automata/`;
+    for (let i = 0; i < size; i++) {
+      id++;
+      const a = link(folder + `algo_${id}_act_${level}.html`, 'Algorithm '+id);
+      a.dataset.id = String(id);
+      grid.append(a);
+    }
+  }
+  links.replaceChildren(list);
+  filter();
+}
+
+for (const run of runs) {
+  const button = document.createElement('button');
+  button.textContent = run[0];
+  button.onclick = () => selectRun(run);
+  tabs.append(button);
+}
+search.oninput = filter;
+selectRun(runs[0]);
+</script>
+</body>
+</html>

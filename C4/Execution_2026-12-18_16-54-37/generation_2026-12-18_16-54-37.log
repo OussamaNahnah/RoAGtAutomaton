@@ -1,0 +1,51 @@
+
+┌──────────────────────────────────────────────────────────────┐
+│                    🚀 EXECUTION STARTED                      │
+├──────────────────────────────────────────────────────────────┤
+│ Time      : 2026-12-18 16:54:37                              │
+└──────────────────────────────────────────────────────────────┘
+
+⏱ [(0.01070 sec)]  •  233 views generated in (0.01020 sec)
+⏱ [(0.01085 sec)]  •  814 rules successfully generated in (0.00005 sec)
+⏱ [(0.01318 sec)]  •  Views: 233 generated, Rules: 814 generated
+⏱ [(25.69514 sec)]  •  15945 parallel rules successfully generated in (25.68182 sec)
+⏱ [(25.69524 sec)]  •  Parallel rules validated in (0.00000 sec)
+⏱ [(25.75687 sec)]  •  After compressing by opacity: Views = 179, Rules = 621, Parallel Rules = 15945
+⏱ [(26.92037 sec)]  •  Simulated goal 1 with target 1 in (0.04799 sec) sec: found 1 execution paths
+⏱ [(28.68194 sec)]  •  Simulated goal 2 with target 1 in (1.76151 sec) sec: found 11 execution paths
+⏱ [(28.71408 sec)]  •  Simulated goal 3 with target 1 in (0.03210 sec) sec: found 1 execution paths
+⏱ [(1 min 10.1073 sec)]  •  Simulated goal 4 with target 1 in (41.39315 sec) sec: found 472 execution paths
+⏱ [(8 min 42.5530 sec)]  •  Simulated goal 5 with target 1 in (7 min 32.4456 sec) sec: found 3902 execution paths
+⏱ [(8 min 42.5768 sec)]  •  Simulated goal 6 with target 1 in (0.02276 sec) sec: found 1 execution paths
+⏱ [(9 min 14.2059 sec)]  •  Simulated goal 7 with target 1 in (31.62908 sec) sec: found 61 execution paths
+⏱ [(9 min 14.2303 sec)]  •  Simulated goal 8 with target 1 in (0.02443 sec) sec: found 1 execution paths
+⏱ [(17 min 32.0200 sec)]  •  Simulated goal 9 with target 1 in (8 min 17.7896 sec) sec: found 8312 execution paths
+⏱ [(17 min 32.0449 sec)]  •  Simulated goal 10 with target 1 in (0.02300 sec) sec: found 1 execution paths
+⏱ [(30 min 10.7164 sec)]  •  Simulated goal 11 with target 1 in (12 min 38.6714 sec) sec: found 3708 execution paths
+⏱ [(30 min 10.7174 sec)]  •  All goals simulated in (29 min 43.8450 sec) sec
+⏱ [(30 min 10.7175 sec)]  •  After goal 1 in (0.00001 sec): 1 global algos found!
+⏱ [(30 min 10.7178 sec)]  •  After goal 2 in (0.00026 sec): 8 global algos found!
+⏱ [(30 min 10.7180 sec)]  •  After goal 3 in (0.00052 sec): 5 global algos found!
+⏱ [(30 min 10.7208 sec)]  •  After goal 4 in (0.00330 sec): 4 global algos found!
+⏱ [(30 min 10.7253 sec)]  •  After goal 5 in (0.00782 sec): 4 global algos found!
+⏱ [(30 min 10.7255 sec)]  •  After goal 6 in (0.00794 sec): 4 global algos found!
+⏱ [(30 min 10.7258 sec)]  •  After goal 7 in (0.00837 sec): 9 global algos found!
+⏱ [(30 min 10.7261 sec)]  •  After goal 8 in (0.00859 sec): 6 global algos found!
+⏱ [(30 min 10.7428 sec)]  •  After goal 9 in (0.02525 sec): 27 global algos found!
+⏱ [(30 min 10.7434 sec)]  •  After goal 10 in (0.02581 sec): 21 global algos found!
+⏱ [(30 min 10.7662 sec)]  •  After goal 11 in (0.04874 sec): 32 global algos found!
+⏱ [(30 min 10.7664 sec)]  •  combinaison in (0.04883 sec)
+⏱ [(30 min 10.7665 sec)]  •  4 levels found, activation levels: [75, 77, 79, 81]
+⏱ [(30 min 11.0254 sec)]  •  Act.75 done in (0.25883 sec) | ✓2 VLD  ✓0 VNLD  ⊗0 blk  ⟲0 cyc  ✖0 col
+⏱ [(30 min 11.5598 sec)]  •  Act.77 done in (0.53432 sec) | ✓12 VLD  ✓0 VNLD  ⊗0 blk  ⟲0 cyc  ✖0 col
+⏱ [(30 min 11.9833 sec)]  •  Act.79 done in (0.42349 sec) | ✓3 VLD  ✓0 VNLD  ⊗0 blk  ⟲0 cyc  ✖0 col
+⏱ [(30 min 12.8330 sec)]  •  Act.81 done in (0.84959 sec) | ✓15 VLD  ✓0 VNLD  ⊗0 blk  ⟲0 cyc  ✖0 col
+⏱ [(30 min 13.5332 sec)]  •  Done in (2.81569 sec) | ✓32 VLD  ✓0 VNLD  ⊗0 blk  ⟲0 cyc  ✖0 col
+
+┌──────────────────────────────────────────────────────────────┐
+│                    🏁 EXECUTION COMPLETED                    │
+├──────────────────────────────────────────────────────────────┤
+│ End Time : 2026-12-18 17:24:51                               │
+│ Duration : (30 min 13.5597 sec)                              │
+└──────────────────────────────────────────────────────────────┘
+

@@ -1,0 +1,1107 @@
+═══════════════════════════════════════════════════
+         HASH COLLISION STATISTICS
+═══════════════════════════════════════════════════
+Total Algorithms: 361
+Unique Hashes:    157
+═══════════════════════════════════════════════════
+
+Hash #1: 054ebbecfb87bf65 → 3 algorithm(s)
+  Rules/color:  [9, 7, 9]
+  Activation:   [10, 8, 7]
+  Movement:     25
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #2: 0578e4cff3ac7620 → 1 algorithm(s)
+  Rules/color:  [11, 5, 5]
+  Activation:   [10, 6, 5]
+  Movement:     21
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #3: 0684819529af5298 → 3 algorithm(s)
+  Rules/color:  [8, 9, 7]
+  Activation:   [9, 10, 5]
+  Movement:     24
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #4: 07c1ab8ec0c95958 → 1 algorithm(s)
+  Rules/color:  [7, 8, 9]
+  Activation:   [7, 9, 8]
+  Movement:     24
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #5: 0957c2ba2b325f69 → 1 algorithm(s)
+  Rules/color:  [12, 8, 4]
+  Activation:   [12, 8, 4]
+  Movement:     24
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #6: 0983afb8ebd89d66 → 1 algorithm(s)
+  Rules/color:  [9, 8, 7]
+  Activation:   [9, 9, 6]
+  Movement:     24
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #7: 0aee4a0210589bfb → 2 algorithm(s)
+  Rules/color:  [8, 8, 7]
+  Activation:   [8, 9, 6]
+  Movement:     23
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #8: 0b1785e5c3c8f4a6 → 1 algorithm(s)
+  Rules/color:  [9, 6, 7]
+  Activation:   [8, 6, 8]
+  Movement:     22
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #9: 0b6f8c1e85d912b1 → 4 algorithm(s)
+  Rules/color:  [11, 5, 8]
+  Activation:   [12, 6, 6]
+  Movement:     24
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #10: 0dde36a7ca6a8316 → 1 algorithm(s)
+  Rules/color:  [11, 8, 4]
+  Activation:   [11, 8, 4]
+  Movement:     23
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #11: 1080c47c69a39410 → 3 algorithm(s)
+  Rules/color:  [10, 7, 8]
+  Activation:   [11, 8, 6]
+  Movement:     25
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #12: 11433c541f312978 → 1 algorithm(s)
+  Rules/color:  [8, 10, 7]
+  Activation:   [9, 11, 5]
+  Movement:     25
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #13: 1297f7e7819f90d4 → 1 algorithm(s)
+  Rules/color:  [10, 5, 9]
+  Activation:   [11, 6, 7]
+  Movement:     24
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #14: 13fd4836e4f9eccf → 2 algorithm(s)
+  Rules/color:  [8, 9, 8]
+  Activation:   [9, 9, 7]
+  Movement:     25
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #15: 18b4d698f9cd70ac → 2 algorithm(s)
+  Rules/color:  [11, 6, 8]
+  Activation:   [11, 7, 7]
+  Movement:     25
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #16: 1cafa0283adea86a → 2 algorithm(s)
+  Rules/color:  [8, 7, 8]
+  Activation:   [8, 8, 7]
+  Movement:     23
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #17: 1d19437e433216a9 → 2 algorithm(s)
+  Rules/color:  [11, 5, 7]
+  Activation:   [12, 6, 5]
+  Movement:     23
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #18: 1eac5891238217ab → 1 algorithm(s)
+  Rules/color:  [9, 7, 6]
+  Activation:   [8, 7, 7]
+  Movement:     22
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #19: 222580359a144e9a → 5 algorithm(s)
+  Rules/color:  [9, 9, 7]
+  Activation:   [10, 9, 6]
+  Movement:     25
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #20: 22791703e903b781 → 1 algorithm(s)
+  Rules/color:  [9, 8, 8]
+  Activation:   [10, 9, 6]
+  Movement:     25
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #21: 230a03a770b26420 → 4 algorithm(s)
+  Rules/color:  [7, 9, 9]
+  Activation:   [8, 10, 7]
+  Movement:     25
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #22: 26b4848f2a7fef28 → 1 algorithm(s)
+  Rules/color:  [9, 8, 8]
+  Activation:   [9, 8, 8]
+  Movement:     25
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #23: 2a98ac8afa8d6eea → 1 algorithm(s)
+  Rules/color:  [8, 7, 10]
+  Activation:   [9, 8, 8]
+  Movement:     25
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #24: 2ad1ef769812f784 → 1 algorithm(s)
+  Rules/color:  [9, 8, 8]
+  Activation:   [9, 9, 7]
+  Movement:     25
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #25: 2e366ccffd7dc3aa → 1 algorithm(s)
+  Rules/color:  [10, 6, 6]
+  Activation:   [8, 7, 7]
+  Movement:     22
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #26: 2ea6b9b985ed7556 → 1 algorithm(s)
+  Rules/color:  [8, 9, 7]
+  Activation:   [7, 10, 7]
+  Movement:     24
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #27: 2f7814cbc801735b → 2 algorithm(s)
+  Rules/color:  [11, 6, 7]
+  Activation:   [12, 7, 5]
+  Movement:     24
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #28: 306ffd2fb92189ad → 4 algorithm(s)
+  Rules/color:  [8, 6, 9]
+  Activation:   [7, 6, 10]
+  Movement:     23
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #29: 30cfcfdbde406612 → 3 algorithm(s)
+  Rules/color:  [9, 7, 7]
+  Activation:   [9, 7, 7]
+  Movement:     23
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #30: 3153b64e3cac63f3 → 3 algorithm(s)
+  Rules/color:  [9, 7, 8]
+  Activation:   [10, 7, 7]
+  Movement:     24
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #31: 35a04a89d06b772b → 1 algorithm(s)
+  Rules/color:  [9, 10, 6]
+  Activation:   [9, 11, 5]
+  Movement:     25
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #32: 379da8f7a136fd73 → 1 algorithm(s)
+  Rules/color:  [7, 8, 8]
+  Activation:   [8, 7, 8]
+  Movement:     23
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #33: 3a20599bae86a9c2 → 3 algorithm(s)
+  Rules/color:  [8, 9, 6]
+  Activation:   [8, 9, 6]
+  Movement:     23
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #34: 3bfd4665329ce23f → 1 algorithm(s)
+  Rules/color:  [9, 8, 5]
+  Activation:   [9, 8, 5]
+  Movement:     22
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #35: 3e03fd7197b6e222 → 1 algorithm(s)
+  Rules/color:  [9, 9, 5]
+  Activation:   [8, 10, 5]
+  Movement:     23
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #36: 3e3a94db00c4db96 → 1 algorithm(s)
+  Rules/color:  [10, 7, 7]
+  Activation:   [10, 8, 6]
+  Movement:     24
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #37: 419bd571165a0433 → 1 algorithm(s)
+  Rules/color:  [12, 5, 7]
+  Activation:   [12, 6, 6]
+  Movement:     24
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #38: 4494d92c6a01c22a → 2 algorithm(s)
+  Rules/color:  [10, 7, 8]
+  Activation:   [11, 7, 7]
+  Movement:     25
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #39: 48f9a06b48b80461 → 1 algorithm(s)
+  Rules/color:  [10, 6, 8]
+  Activation:   [11, 6, 7]
+  Movement:     24
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #40: 49e8a9b1ff43967d → 1 algorithm(s)
+  Rules/color:  [8, 10, 6]
+  Activation:   [9, 11, 4]
+  Movement:     24
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #41: 4f507381b6b094b2 → 6 algorithm(s)
+  Rules/color:  [8, 8, 8]
+  Activation:   [9, 9, 6]
+  Movement:     24
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #42: 4fd5eb814d140b03 → 1 algorithm(s)
+  Rules/color:  [9, 7, 7]
+  Activation:   [10, 8, 5]
+  Movement:     23
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #43: 5148a56c0944f15b → 3 algorithm(s)
+  Rules/color:  [11, 8, 5]
+  Activation:   [12, 7, 5]
+  Movement:     24
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #44: 51bd596bef3e78f7 → 1 algorithm(s)
+  Rules/color:  [8, 10, 5]
+  Activation:   [8, 10, 5]
+  Movement:     23
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #45: 52043a7cf6159ba2 → 3 algorithm(s)
+  Rules/color:  [9, 8, 7]
+  Activation:   [10, 8, 6]
+  Movement:     24
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #46: 544b295fd267d9d2 → 2 algorithm(s)
+  Rules/color:  [8, 9, 6]
+  Activation:   [8, 10, 5]
+  Movement:     23
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #47: 54d0eb16a5dc676b → 2 algorithm(s)
+  Rules/color:  [9, 10, 6]
+  Activation:   [10, 10, 5]
+  Movement:     25
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #48: 5812174d1daa5fd1 → 1 algorithm(s)
+  Rules/color:  [9, 5, 8]
+  Activation:   [9, 6, 7]
+  Movement:     22
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #49: 5865ed2df985e956 → 1 algorithm(s)
+  Rules/color:  [11, 7, 6]
+  Activation:   [12, 8, 4]
+  Movement:     24
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #50: 589734ff59a67125 → 1 algorithm(s)
+  Rules/color:  [10, 8, 7]
+  Activation:   [11, 8, 6]
+  Movement:     25
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #51: 59d67f0fba1d9f9b → 5 algorithm(s)
+  Rules/color:  [9, 7, 7]
+  Activation:   [8, 7, 8]
+  Movement:     23
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #52: 5dc1a35b11a0c0af → 4 algorithm(s)
+  Rules/color:  [9, 10, 5]
+  Activation:   [9, 10, 5]
+  Movement:     24
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #53: 5ddaa0adc481e277 → 1 algorithm(s)
+  Rules/color:  [8, 9, 8]
+  Activation:   [8, 10, 7]
+  Movement:     25
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #54: 611b72a03de91b40 → 1 algorithm(s)
+  Rules/color:  [9, 7, 7]
+  Activation:   [10, 7, 6]
+  Movement:     23
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #55: 61a7cf03c8e49cc6 → 1 algorithm(s)
+  Rules/color:  [7, 7, 9]
+  Activation:   [8, 6, 9]
+  Movement:     23
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #56: 61b159dbe18318ad → 7 algorithm(s)
+  Rules/color:  [10, 10, 4]
+  Activation:   [10, 10, 4]
+  Movement:     24
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #57: 63705066eab9bdd4 → 1 algorithm(s)
+  Rules/color:  [9, 6, 9]
+  Activation:   [9, 7, 8]
+  Movement:     24
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #58: 637eff683f2e8756 → 4 algorithm(s)
+  Rules/color:  [11, 7, 5]
+  Activation:   [11, 7, 5]
+  Movement:     23
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #59: 63f339b76f616a2a → 2 algorithm(s)
+  Rules/color:  [11, 6, 5]
+  Activation:   [11, 6, 5]
+  Movement:     22
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #60: 644a8917871f90f2 → 1 algorithm(s)
+  Rules/color:  [12, 7, 4]
+  Activation:   [11, 7, 5]
+  Movement:     23
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #61: 645950c526fdbd9f → 2 algorithm(s)
+  Rules/color:  [10, 9, 4]
+  Activation:   [10, 9, 4]
+  Movement:     23
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #62: 65cd924ccdd651ed → 8 algorithm(s)
+  Rules/color:  [8, 10, 6]
+  Activation:   [9, 10, 5]
+  Movement:     24
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #63: 67dcedc6d115ab57 → 2 algorithm(s)
+  Rules/color:  [11, 6, 7]
+  Activation:   [11, 7, 6]
+  Movement:     24
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #64: 6884f63816d500a4 → 2 algorithm(s)
+  Rules/color:  [11, 9, 4]
+  Activation:   [11, 9, 4]
+  Movement:     24
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #65: 6a20b35188d53a2f → 1 algorithm(s)
+  Rules/color:  [10, 9, 5]
+  Activation:   [9, 10, 5]
+  Movement:     24
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #66: 6a4551792bb8c475 → 4 algorithm(s)
+  Rules/color:  [10, 9, 5]
+  Activation:   [10, 9, 5]
+  Movement:     24
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #67: 6b29647c89b54a37 → 3 algorithm(s)
+  Rules/color:  [8, 9, 6]
+  Activation:   [7, 10, 6]
+  Movement:     23
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #68: 6cd9d242b308e91b → 1 algorithm(s)
+  Rules/color:  [10, 6, 9]
+  Activation:   [11, 7, 7]
+  Movement:     25
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #69: 6d684df77747f13d → 7 algorithm(s)
+  Rules/color:  [9, 7, 8]
+  Activation:   [10, 8, 6]
+  Movement:     24
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #70: 709274c9b8331944 → 1 algorithm(s)
+  Rules/color:  [9, 6, 8]
+  Activation:   [9, 6, 8]
+  Movement:     23
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #71: 732710d6f120451f → 1 algorithm(s)
+  Rules/color:  [10, 7, 7]
+  Activation:   [10, 7, 7]
+  Movement:     24
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #72: 74f5733f895f5f77 → 3 algorithm(s)
+  Rules/color:  [9, 8, 7]
+  Activation:   [9, 8, 7]
+  Movement:     24
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #73: 7732c5f2c9dfb2c0 → 3 algorithm(s)
+  Rules/color:  [12, 6, 5]
+  Activation:   [12, 6, 5]
+  Movement:     23
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #74: 794473eae91c7d58 → 1 algorithm(s)
+  Rules/color:  [10, 5, 8]
+  Activation:   [11, 6, 6]
+  Movement:     23
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #75: 7ae92681148c9d8e → 3 algorithm(s)
+  Rules/color:  [10, 9, 6]
+  Activation:   [10, 10, 5]
+  Movement:     25
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #76: 7ba2c0d16aee9c29 → 1 algorithm(s)
+  Rules/color:  [9, 10, 4]
+  Activation:   [8, 10, 5]
+  Movement:     23
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #77: 855599900037647d → 3 algorithm(s)
+  Rules/color:  [11, 8, 5]
+  Activation:   [11, 8, 5]
+  Movement:     24
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #78: 85e5ad4f75fb1854 → 1 algorithm(s)
+  Rules/color:  [9, 5, 7]
+  Activation:   [8, 6, 7]
+  Movement:     21
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #79: 8869dfea41e23860 → 5 algorithm(s)
+  Rules/color:  [10, 8, 5]
+  Activation:   [10, 8, 5]
+  Movement:     23
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #80: 8ac33cdd1c53b646 → 5 algorithm(s)
+  Rules/color:  [8, 6, 10]
+  Activation:   [9, 7, 8]
+  Movement:     24
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #81: 8cfdab336f568d88 → 1 algorithm(s)
+  Rules/color:  [12, 7, 5]
+  Activation:   [12, 7, 5]
+  Movement:     24
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #82: 8fbe78799a3aa80b → 10 algorithm(s)
+  Rules/color:  [8, 9, 7]
+  Activation:   [9, 9, 6]
+  Movement:     24
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #83: 9183387841b0205b → 3 algorithm(s)
+  Rules/color:  [10, 8, 6]
+  Activation:   [10, 9, 5]
+  Movement:     24
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #84: 93b737326eb1f476 → 1 algorithm(s)
+  Rules/color:  [9, 8, 6]
+  Activation:   [8, 8, 7]
+  Movement:     23
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #85: 946c8b745c93fdd4 → 1 algorithm(s)
+  Rules/color:  [8, 7, 8]
+  Activation:   [7, 7, 9]
+  Movement:     23
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #86: 961ebab97b348e41 → 1 algorithm(s)
+  Rules/color:  [8, 8, 9]
+  Activation:   [9, 8, 8]
+  Movement:     25
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #87: 96550e49b29b5c75 → 3 algorithm(s)
+  Rules/color:  [11, 10, 4]
+  Activation:   [11, 10, 4]
+  Movement:     25
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #88: 967395256f87526f → 1 algorithm(s)
+  Rules/color:  [9, 8, 6]
+  Activation:   [8, 9, 6]
+  Movement:     23
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #89: 998859dc64952cfc → 2 algorithm(s)
+  Rules/color:  [10, 8, 6]
+  Activation:   [10, 8, 6]
+  Movement:     24
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #90: 99a97ff837325594 → 3 algorithm(s)
+  Rules/color:  [8, 8, 8]
+  Activation:   [9, 8, 7]
+  Movement:     24
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #91: 9bb71f1a6cc956c5 → 1 algorithm(s)
+  Rules/color:  [11, 6, 7]
+  Activation:   [12, 6, 6]
+  Movement:     24
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #92: 9ca867588ceda867 → 4 algorithm(s)
+  Rules/color:  [9, 10, 6]
+  Activation:   [9, 10, 6]
+  Movement:     25
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #93: 9eb5a1df2d306b18 → 2 algorithm(s)
+  Rules/color:  [7, 10, 8]
+  Activation:   [8, 11, 6]
+  Movement:     25
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #94: 9f7eba86f1b4ae3c → 2 algorithm(s)
+  Rules/color:  [9, 8, 8]
+  Activation:   [10, 8, 7]
+  Movement:     25
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #95: a35aaebe786d1e27 → 3 algorithm(s)
+  Rules/color:  [10, 7, 6]
+  Activation:   [10, 8, 5]
+  Movement:     23
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #96: a4611402ed923a05 → 1 algorithm(s)
+  Rules/color:  [12, 6, 6]
+  Activation:   [12, 7, 5]
+  Movement:     24
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #97: a84671c87220af29 → 3 algorithm(s)
+  Rules/color:  [8, 9, 8]
+  Activation:   [9, 10, 6]
+  Movement:     25
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #98: a913c4e5a8c8bcc2 → 6 algorithm(s)
+  Rules/color:  [8, 8, 7]
+  Activation:   [8, 8, 7]
+  Movement:     23
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #99: a9ea5f2c5e24a3c1 → 4 algorithm(s)
+  Rules/color:  [9, 6, 9]
+  Activation:   [10, 7, 7]
+  Movement:     24
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #100: ab0a768e1ab3da9a → 1 algorithm(s)
+  Rules/color:  [11, 5, 7]
+  Activation:   [11, 6, 6]
+  Movement:     23
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #101: abbe8353feb63e0d → 1 algorithm(s)
+  Rules/color:  [8, 11, 6]
+  Activation:   [8, 11, 6]
+  Movement:     25
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #102: ac24d17d9b06b694 → 1 algorithm(s)
+  Rules/color:  [9, 6, 6]
+  Activation:   [7, 7, 7]
+  Movement:     21
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #103: aceab1fadab334c6 → 1 algorithm(s)
+  Rules/color:  [8, 10, 5]
+  Activation:   [8, 11, 4]
+  Movement:     23
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #104: ae7ae7becd867039 → 2 algorithm(s)
+  Rules/color:  [9, 8, 7]
+  Activation:   [10, 9, 5]
+  Movement:     24
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #105: b05905e7240d5da5 → 2 algorithm(s)
+  Rules/color:  [7, 9, 9]
+  Activation:   [8, 9, 8]
+  Movement:     25
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #106: b252eafcf33fd19a → 1 algorithm(s)
+  Rules/color:  [7, 9, 8]
+  Activation:   [7, 10, 7]
+  Movement:     24
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #107: b29b31af6213472e → 1 algorithm(s)
+  Rules/color:  [11, 6, 6]
+  Activation:   [11, 7, 5]
+  Movement:     23
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #108: b85d5305c44e461c → 4 algorithm(s)
+  Rules/color:  [7, 10, 8]
+  Activation:   [8, 10, 7]
+  Movement:     25
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #109: b9503e3327594fae → 1 algorithm(s)
+  Rules/color:  [11, 9, 4]
+  Activation:   [12, 9, 3]
+  Movement:     24
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #110: baf27986de5df5ec → 1 algorithm(s)
+  Rules/color:  [11, 6, 6]
+  Activation:   [11, 6, 6]
+  Movement:     23
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #111: bb216b6a1825a25e → 1 algorithm(s)
+  Rules/color:  [10, 6, 8]
+  Activation:   [11, 7, 6]
+  Movement:     24
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #112: bb27c5e10fb9dee3 → 1 algorithm(s)
+  Rules/color:  [10, 8, 7]
+  Activation:   [11, 9, 5]
+  Movement:     25
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #113: bb7fc2a3c0555a33 → 2 algorithm(s)
+  Rules/color:  [10, 7, 7]
+  Activation:   [11, 7, 6]
+  Movement:     24
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #114: bc662da8e0e49633 → 2 algorithm(s)
+  Rules/color:  [11, 7, 6]
+  Activation:   [12, 7, 5]
+  Movement:     24
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #115: bfe95b47ee329642 → 6 algorithm(s)
+  Rules/color:  [7, 8, 10]
+  Activation:   [8, 9, 8]
+  Movement:     25
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #116: c233575b5013bc7f → 3 algorithm(s)
+  Rules/color:  [7, 11, 7]
+  Activation:   [8, 11, 6]
+  Movement:     25
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #117: c28055ba625d0baa → 5 algorithm(s)
+  Rules/color:  [9, 9, 6]
+  Activation:   [9, 9, 6]
+  Movement:     24
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #118: c4294cb6ef285e35 → 1 algorithm(s)
+  Rules/color:  [10, 5, 7]
+  Activation:   [10, 5, 7]
+  Movement:     22
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #119: c7464976a937d788 → 2 algorithm(s)
+  Rules/color:  [10, 6, 7]
+  Activation:   [10, 7, 6]
+  Movement:     23
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #120: c7745bc44e946f46 → 2 algorithm(s)
+  Rules/color:  [9, 8, 6]
+  Activation:   [9, 8, 6]
+  Movement:     23
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #121: c91f669edf42b332 → 1 algorithm(s)
+  Rules/color:  [11, 5, 7]
+  Activation:   [11, 5, 7]
+  Movement:     23
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #122: c9779aa0cce291a7 → 3 algorithm(s)
+  Rules/color:  [9, 6, 10]
+  Activation:   [10, 7, 8]
+  Movement:     25
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #123: c99788bf8e2d91e7 → 4 algorithm(s)
+  Rules/color:  [9, 9, 6]
+  Activation:   [9, 10, 5]
+  Movement:     24
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #124: ca307e163e988075 → 2 algorithm(s)
+  Rules/color:  [11, 8, 6]
+  Activation:   [11, 9, 5]
+  Movement:     25
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #125: cc5dbe7af0a55c67 → 2 algorithm(s)
+  Rules/color:  [10, 10, 5]
+  Activation:   [11, 10, 4]
+  Movement:     25
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #126: ce8295c62b141091 → 1 algorithm(s)
+  Rules/color:  [8, 11, 6]
+  Activation:   [8, 12, 5]
+  Movement:     25
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #127: cf39e16113fba702 → 6 algorithm(s)
+  Rules/color:  [9, 7, 6]
+  Activation:   [9, 7, 6]
+  Movement:     22
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #128: cfa8a2428036895d → 1 algorithm(s)
+  Rules/color:  [9, 9, 5]
+  Activation:   [9, 9, 5]
+  Movement:     23
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #129: cfcbb77fd5da9e67 → 3 algorithm(s)
+  Rules/color:  [9, 9, 6]
+  Activation:   [10, 9, 5]
+  Movement:     24
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #130: d093468ca72efb17 → 3 algorithm(s)
+  Rules/color:  [9, 7, 8]
+  Activation:   [9, 8, 7]
+  Movement:     24
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #131: d13fe4ffd470eeb9 → 1 algorithm(s)
+  Rules/color:  [10, 6, 7]
+  Activation:   [9, 6, 8]
+  Movement:     23
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #132: d20c2ac7aeebebc1 → 1 algorithm(s)
+  Rules/color:  [10, 7, 6]
+  Activation:   [11, 7, 5]
+  Movement:     23
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #133: d2c5265c56af4399 → 4 algorithm(s)
+  Rules/color:  [12, 7, 4]
+  Activation:   [12, 7, 4]
+  Movement:     23
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #134: d3dd31760b5789e2 → 3 algorithm(s)
+  Rules/color:  [10, 8, 5]
+  Activation:   [11, 7, 5]
+  Movement:     23
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #135: d5f03a394c2cfedb → 3 algorithm(s)
+  Rules/color:  [8, 9, 8]
+  Activation:   [8, 9, 8]
+  Movement:     25
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #136: d6b0c1d7106eba24 → 4 algorithm(s)
+  Rules/color:  [9, 10, 5]
+  Activation:   [10, 10, 4]
+  Movement:     24
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #137: dbd9f49356364a2f → 1 algorithm(s)
+  Rules/color:  [8, 6, 8]
+  Activation:   [6, 7, 9]
+  Movement:     22
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #138: dd03fe46ae3cdb20 → 1 algorithm(s)
+  Rules/color:  [9, 8, 4]
+  Activation:   [8, 8, 5]
+  Movement:     21
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #139: e0743667eb492f74 → 1 algorithm(s)
+  Rules/color:  [10, 5, 8]
+  Activation:   [10, 6, 7]
+  Movement:     23
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #140: e0c3fe01916c1661 → 2 algorithm(s)
+  Rules/color:  [8, 10, 7]
+  Activation:   [9, 10, 6]
+  Movement:     25
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #141: e26c01912b317a45 → 2 algorithm(s)
+  Rules/color:  [11, 8, 5]
+  Activation:   [12, 8, 4]
+  Movement:     24
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #142: e2dfeffdfec83009 → 3 algorithm(s)
+  Rules/color:  [11, 7, 6]
+  Activation:   [11, 8, 5]
+  Movement:     24
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #143: e62bd33e382da9a3 → 3 algorithm(s)
+  Rules/color:  [10, 9, 6]
+  Activation:   [10, 9, 6]
+  Movement:     25
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #144: e8b2c933828ab39c → 2 algorithm(s)
+  Rules/color:  [10, 6, 8]
+  Activation:   [10, 7, 7]
+  Movement:     24
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #145: e91395a627c32cd2 → 1 algorithm(s)
+  Rules/color:  [11, 8, 6]
+  Activation:   [11, 8, 6]
+  Movement:     25
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #146: e92fae9df90bfe3b → 4 algorithm(s)
+  Rules/color:  [8, 8, 7]
+  Activation:   [7, 8, 8]
+  Movement:     23
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #147: e942ea990dbefe61 → 6 algorithm(s)
+  Rules/color:  [8, 7, 8]
+  Activation:   [8, 7, 8]
+  Movement:     23
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #148: ec9b142eda7e1a4c → 1 algorithm(s)
+  Rules/color:  [10, 5, 7]
+  Activation:   [10, 6, 6]
+  Movement:     22
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #149: ecf3ac025b4a9ecc → 1 algorithm(s)
+  Rules/color:  [10, 6, 6]
+  Activation:   [10, 6, 6]
+  Movement:     22
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #150: f0056e427d1e37b9 → 1 algorithm(s)
+  Rules/color:  [10, 7, 6]
+  Activation:   [9, 7, 7]
+  Movement:     23
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #151: f2f88027f6b4dff0 → 2 algorithm(s)
+  Rules/color:  [8, 9, 6]
+  Activation:   [7, 9, 7]
+  Movement:     23
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #152: f3cf6fb7ea134c03 → 3 algorithm(s)
+  Rules/color:  [10, 6, 7]
+  Activation:   [10, 6, 7]
+  Movement:     23
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #153: f53923b09af51e96 → 1 algorithm(s)
+  Rules/color:  [9, 6, 7]
+  Activation:   [9, 6, 7]
+  Movement:     22
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #154: f53c8dfa8a98c01c → 6 algorithm(s)
+  Rules/color:  [8, 7, 9]
+  Activation:   [9, 8, 7]
+  Movement:     24
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #155: f704b1edf5b28010 → 1 algorithm(s)
+  Rules/color:  [8, 6, 9]
+  Activation:   [8, 6, 9]
+  Movement:     23
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #156: fe146281d74ffd3e → 1 algorithm(s)
+  Rules/color:  [10, 6, 7]
+  Activation:   [11, 6, 6]
+  Movement:     23
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #157: fe1a4905eaea9ef1 → 6 algorithm(s)
+  Rules/color:  [10, 7, 6]
+  Activation:   [10, 7, 6]
+  Movement:     23
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Generated: 2026-12-21 10:06:06

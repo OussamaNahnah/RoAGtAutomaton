@@ -1,0 +1,50 @@
+═══════════════════════════════════════════════════
+         HASH COLLISION STATISTICS
+═══════════════════════════════════════════════════
+Total Algorithms: 8
+Unique Hashes:    6
+═══════════════════════════════════════════════════
+
+Hash #1: 1dbd27dccb9bd85c → 2 algorithm(s)
+  Rules/color:  [8, 6, 8]
+  Activation:   [8, 7, 7]
+  Movement:     22
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #2: 6ecdefe8cd3735b4 → 1 algorithm(s)
+  Rules/color:  [8, 7, 6]
+  Activation:   [7, 8, 6]
+  Movement:     21
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #3: 98f8517a2c2f159b → 1 algorithm(s)
+  Rules/color:  [9, 7, 6]
+  Activation:   [8, 8, 6]
+  Movement:     22
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #4: a16edf8877dd06f4 → 1 algorithm(s)
+  Rules/color:  [8, 9, 5]
+  Activation:   [8, 10, 4]
+  Movement:     22
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #5: e91711797a3dbb45 → 1 algorithm(s)
+  Rules/color:  [9, 9, 5]
+  Activation:   [9, 10, 4]
+  Movement:     23
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #6: f5298465512415da → 2 algorithm(s)
+  Rules/color:  [9, 6, 8]
+  Activation:   [9, 7, 7]
+  Movement:     23
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Generated: 2026-12-21 10:05:59

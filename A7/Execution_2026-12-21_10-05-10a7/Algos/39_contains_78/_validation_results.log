@@ -1,0 +1,476 @@
+VALIDATION SUMMARY (Algorithm-Level Status)
+— Validated (LD):     78/78
+      ↳ algo_100_act_39.web-algo, algo_101_act_39.web-algo, algo_102_act_39.web-algo, algo_103_act_39.web-algo, algo_104_act_39.web-algo, algo_105_act_39.web-algo, algo_106_act_39.web-algo, algo_107_act_39.web-algo, algo_108_act_39.web-algo, algo_109_act_39.web-algo, algo_110_act_39.web-algo, algo_111_act_39.web-algo, algo_112_act_39.web-algo, algo_113_act_39.web-algo, algo_114_act_39.web-algo, algo_115_act_39.web-algo, algo_116_act_39.web-algo, algo_117_act_39.web-algo, algo_118_act_39.web-algo, algo_119_act_39.web-algo, algo_120_act_39.web-algo, algo_121_act_39.web-algo, algo_122_act_39.web-algo, algo_123_act_39.web-algo, algo_124_act_39.web-algo, algo_125_act_39.web-algo, algo_126_act_39.web-algo, algo_127_act_39.web-algo, algo_128_act_39.web-algo, algo_51_act_39.web-algo, algo_52_act_39.web-algo, algo_53_act_39.web-algo, algo_54_act_39.web-algo, algo_55_act_39.web-algo, algo_56_act_39.web-algo, algo_57_act_39.web-algo, algo_58_act_39.web-algo, algo_59_act_39.web-algo, algo_60_act_39.web-algo, algo_61_act_39.web-algo, algo_62_act_39.web-algo, algo_63_act_39.web-algo, algo_64_act_39.web-algo, algo_65_act_39.web-algo, algo_66_act_39.web-algo, algo_67_act_39.web-algo, algo_68_act_39.web-algo, algo_69_act_39.web-algo, algo_70_act_39.web-algo, algo_71_act_39.web-algo, algo_72_act_39.web-algo, algo_73_act_39.web-algo, algo_74_act_39.web-algo, algo_75_act_39.web-algo, algo_76_act_39.web-algo, algo_77_act_39.web-algo, algo_78_act_39.web-algo, algo_79_act_39.web-algo, algo_80_act_39.web-algo, algo_81_act_39.web-algo, algo_82_act_39.web-algo, algo_83_act_39.web-algo, algo_84_act_39.web-algo, algo_85_act_39.web-algo, algo_86_act_39.web-algo, algo_87_act_39.web-algo, algo_88_act_39.web-algo, algo_89_act_39.web-algo, algo_90_act_39.web-algo, algo_91_act_39.web-algo, algo_92_act_39.web-algo, algo_93_act_39.web-algo, algo_94_act_39.web-algo, algo_95_act_39.web-algo, algo_96_act_39.web-algo, algo_97_act_39.web-algo, algo_98_act_39.web-algo, algo_99_act_39.web-algo
+— Validated (NOT-LD): 0/78
+— Blocked:            0/78
+— Cyclic:             0/78
+— Collision:          0/78
+
+26) algo_72_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+4) algo_96_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+59) algo_71_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+67) algo_65_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+10) algo_80_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+46) algo_125_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+56) algo_85_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+9) algo_113_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+18) algo_58_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+43) algo_52_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+16) algo_99_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+7) algo_54_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+38) algo_82_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+22) algo_115_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+55) algo_105_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+61) algo_51_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+37) algo_60_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+53) algo_102_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+57) algo_77_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+11) algo_57_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+5) algo_120_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+54) algo_106_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+77) algo_83_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+19) algo_87_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+62) algo_69_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+47) algo_91_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+73) algo_107_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+32) algo_63_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+15) algo_118_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+41) algo_117_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+68) algo_86_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+17) algo_88_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+29) algo_98_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+40) algo_79_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+12) algo_122_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+76) algo_110_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+51) algo_74_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+71) algo_95_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+52) algo_67_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+6) algo_128_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+0) algo_112_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+60) algo_100_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+21) algo_121_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+34) algo_59_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+65) algo_78_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+25) algo_127_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+23) algo_64_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+30) algo_62_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+2) algo_81_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+75) algo_103_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+27) algo_119_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+70) algo_70_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+39) algo_94_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+45) algo_76_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+24) algo_123_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+33) algo_93_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+3) algo_111_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+28) algo_104_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+44) algo_61_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+8) algo_109_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+13) algo_53_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+66) algo_68_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+49) algo_75_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+64) algo_55_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+42) algo_90_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+50) algo_89_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+14) algo_84_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+1) algo_108_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+31) algo_116_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+20) algo_73_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+63) algo_124_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+69) algo_56_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+48) algo_66_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+72) algo_126_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+58) algo_97_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+35) algo_114_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+74) algo_92_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+
+36) algo_101_act_39.web-algo ................... [VALIDATED] (✅4  ⚠️0  ❌0  🔄0  💥0)
+    • Config 0 .................... [VALIDATED] - Fully explored successfully
+    • Config 1 .................... [VALIDATED] - Fully explored successfully
+    • Config 2 .................... [VALIDATED] - Fully explored successfully
+    • Config 3 .................... [VALIDATED] - Fully explored successfully
+

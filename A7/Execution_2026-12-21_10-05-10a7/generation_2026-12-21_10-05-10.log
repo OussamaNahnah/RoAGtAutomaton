@@ -1,0 +1,54 @@
+
+┌──────────────────────────────────────────────────────────────┐
+│                    🚀 EXECUTION STARTED                      │
+├──────────────────────────────────────────────────────────────┤
+│ Time      : 2026-12-21 10:05:10                              │
+└──────────────────────────────────────────────────────────────┘
+
+⏱ [(0.00109 sec)]  •  54 views generated in (0.00072 sec)
+⏱ [(0.00121 sec)]  •  567 rules successfully generated in (0.00004 sec)
+⏱ [(0.00236 sec)]  •  Views: 54 generated, Rules: 567 generated
+⏱ [(1.36725 sec)]  •  4266 parallel rules successfully generated in (1.36479 sec)
+⏱ [(1.36739 sec)]  •  Parallel rules validated in (0.00000 sec)
+⏱ [(1.43772 sec)]  •  After compressing by opacity: Views = 54, Rules = 567, Parallel Rules = 4266
+⏱ [(1.51057 sec)]  •  Simulated goal 1 with target 1 in (0.00560 sec) sec: found 1 execution paths
+⏱ [(2.32397 sec)]  •  Simulated goal 2 with target 1 in (0.81334 sec) sec: found 3057 execution paths
+⏱ [(2.33076 sec)]  •  Simulated goal 3 with target 1 in (0.00584 sec) sec: found 1 execution paths
+⏱ [(3.12133 sec)]  •  Simulated goal 4 with target 1 in (0.79051 sec) sec: found 2980 execution paths
+⏱ [(4.83995 sec)]  •  Simulated goal 5 with target 1 in (1.71776 sec) sec: found 863 execution paths
+⏱ [(4.84341 sec)]  •  Simulated goal 6 with target 1 in (0.00334 sec) sec: found 1 execution paths
+⏱ [(47.59525 sec)]  •  Simulated goal 7 with target 1 in (42.75179 sec) sec: found 18637 execution paths
+⏱ [(47.59841 sec)]  •  All goals simulated in (46.09345 sec) sec
+⏱ [(47.59895 sec)]  •  After goal 1 in (0.00000 sec): 1 global algos found!
+⏱ [(47.60455 sec)]  •  After goal 2 in (0.00560 sec): 33 global algos found!
+⏱ [(47.60495 sec)]  •  After goal 3 in (0.00601 sec): 24 global algos found!
+⏱ [(47.62539 sec)]  •  After goal 4 in (0.02645 sec): 282 global algos found!
+⏱ [(47.68668 sec)]  •  After goal 5 in (0.08774 sec): 606 global algos found!
+⏱ [(47.68867 sec)]  •  After goal 6 in (0.08972 sec): 202 global algos found!
+⏱ [(48.56692 sec)]  •  After goal 7 in (0.96780 sec): 2326 global algos found!
+⏱ [(48.56699 sec)]  •  combinaison in (0.96805 sec)
+⏱ [(48.56734 sec)]  •  15 levels found, activation levels: [36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50]
+⏱ [(48.60036 sec)]  •  Act.36 done in (0.03288 sec) | ✓4 VLD  ✓0 VNLD  ⊗0 blk  ⟲0 cyc  ✖0 col
+⏱ [(48.64471 sec)]  •  Act.37 done in (0.04429 sec) | ✓8 VLD  ✓0 VNLD  ⊗0 blk  ⟲0 cyc  ✖0 col
+⏱ [(48.83142 sec)]  •  Act.38 done in (0.18666 sec) | ✓38 VLD  ✓0 VNLD  ⊗0 blk  ⟲0 cyc  ✖0 col
+⏱ [(49.14606 sec)]  •  Act.39 done in (0.31451 sec) | ✓78 VLD  ✓0 VNLD  ⊗0 blk  ⟲0 cyc  ✖0 col
+⏱ [(50.04466 sec)]  •  Act.40 done in (0.89839 sec) | ✓170 VLD  ✓0 VNLD  ⊗0 blk  ⟲0 cyc  ✖0 col
+⏱ [(51.21259 sec)]  •  Act.41 done in (1.16766 sec) | ✓171 VLD  ✓0 VNLD  ⊗0 blk  ⟲0 cyc  ✖0 col
+⏱ [(53.90351 sec)]  •  Act.42 done in (2.69046 sec) | ✓348 VLD  ✓0 VNLD  ⊗0 blk  ⟲0 cyc  ✖0 col
+⏱ [(56.81538 sec)]  •  Act.43 done in (2.91135 sec) | ✓361 VLD  ✓0 VNLD  ⊗0 blk  ⟲0 cyc  ✖0 col
+⏱ [(59.42326 sec)]  •  Act.44 done in (2.60713 sec) | ✓345 VLD  ✓0 VNLD  ⊗0 blk  ⟲0 cyc  ✖0 col
+⏱ [(1 min 2.3049 sec)]  •  Act.45 done in (2.88086 sec) | ✓315 VLD  ✓0 VNLD  ⊗0 blk  ⟲0 cyc  ✖0 col
+⏱ [(1 min 4.7294 sec)]  •  Act.46 done in (2.42375 sec) | ✓253 VLD  ✓0 VNLD  ⊗0 blk  ⟲0 cyc  ✖0 col
+⏱ [(1 min 5.8475 sec)]  •  Act.47 done in (1.11774 sec) | ✓148 VLD  ✓0 VNLD  ⊗0 blk  ⟲0 cyc  ✖0 col
+⏱ [(1 min 6.2248 sec)]  •  Act.48 done in (0.37691 sec) | ✓62 VLD  ✓0 VNLD  ⊗0 blk  ⟲0 cyc  ✖0 col
+⏱ [(1 min 6.3620 sec)]  •  Act.49 done in (0.13699 sec) | ✓21 VLD  ✓0 VNLD  ⊗0 blk  ⟲0 cyc  ✖0 col
+⏱ [(1 min 6.4143 sec)]  •  Act.50 done in (0.05213 sec) | ✓4 VLD  ✓0 VNLD  ⊗0 blk  ⟲0 cyc  ✖0 col
+⏱ [(1 min 8.9139 sec)]  •  Done in (21.31492 sec) | ✓2326 VLD  ✓0 VNLD  ⊗0 blk  ⟲0 cyc  ✖0 col
+
+┌──────────────────────────────────────────────────────────────┐
+│                    🏁 EXECUTION COMPLETED                    │
+├──────────────────────────────────────────────────────────────┤
+│ End Time : 2026-12-21 10:06:19                               │
+│ Duration : (1 min 8.9348 sec)                                │
+└──────────────────────────────────────────────────────────────┘
+

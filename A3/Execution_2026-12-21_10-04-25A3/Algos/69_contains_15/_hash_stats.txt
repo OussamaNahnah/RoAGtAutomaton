@@ -1,0 +1,99 @@
+═══════════════════════════════════════════════════
+         HASH COLLISION STATISTICS
+═══════════════════════════════════════════════════
+Total Algorithms: 15
+Unique Hashes:    13
+═══════════════════════════════════════════════════
+
+Hash #1: 04e4f47fd1d897b2 → 1 algorithm(s)
+  Rules/color:  [11, 13, 13]
+  Activation:   [13, 12, 12]
+  Movement:     37
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #2: 14ea9c2a38e019b2 → 1 algorithm(s)
+  Rules/color:  [11, 14, 12]
+  Activation:   [13, 13, 11]
+  Movement:     37
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #3: 383353337fdfa6d1 → 1 algorithm(s)
+  Rules/color:  [14, 13, 10]
+  Activation:   [16, 12, 9]
+  Movement:     37
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #4: 4d8c993b85b38539 → 1 algorithm(s)
+  Rules/color:  [11, 14, 12]
+  Activation:   [14, 12, 11]
+  Movement:     37
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #5: 4e4fb040b4987e0a → 1 algorithm(s)
+  Rules/color:  [11, 14, 12]
+  Activation:   [12, 13, 12]
+  Movement:     37
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #6: 5b7cb38dd41e922d → 1 algorithm(s)
+  Rules/color:  [11, 13, 13]
+  Activation:   [12, 12, 13]
+  Movement:     37
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #7: 5cf0bfd83361e51c → 1 algorithm(s)
+  Rules/color:  [11, 15, 11]
+  Activation:   [14, 13, 10]
+  Movement:     37
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #8: 77c9ecb2a276ae82 → 1 algorithm(s)
+  Rules/color:  [12, 13, 11]
+  Activation:   [13, 12, 11]
+  Movement:     36
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #9: 8cb9c0d82203e891 → 2 algorithm(s)
+  Rules/color:  [11, 15, 12]
+  Activation:   [13, 13, 12]
+  Movement:     38
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #10: 974f985d040372ea → 1 algorithm(s)
+  Rules/color:  [14, 13, 9]
+  Activation:   [15, 12, 9]
+  Movement:     36
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #11: a01040cadd77e14f → 1 algorithm(s)
+  Rules/color:  [12, 13, 12]
+  Activation:   [14, 12, 11]
+  Movement:     37
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #12: d7f4fcdf33a27938 → 1 algorithm(s)
+  Rules/color:  [11, 12, 14]
+  Activation:   [14, 11, 12]
+  Movement:     37
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Hash #13: e1ce0dd11240fa4c → 2 algorithm(s)
+  Rules/color:  [11, 14, 13]
+  Activation:   [13, 12, 13]
+  Movement:     38
+  Idle/color:   [0, 0, 0]
+  Opacity:      [] groups
+
+Generated: 2026-12-21 10:04:36

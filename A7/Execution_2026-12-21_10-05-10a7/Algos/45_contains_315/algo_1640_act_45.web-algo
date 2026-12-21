@@ -1,0 +1,227 @@
+# 0,475,0,735,367,0,5479
+# 427;427,432,293,3928;1382;1382,1388,1856,2963;1382,1388,1861,2131;887;887,890,1243,2539,72
+****** OPTIONS ******
+version: 1
+walls:
+  - - 0
+    - 0
+    - 0
+  - - 11
+    - 11
+    - 2
+chirality: true
+visibilityRange: 1
+dimension: 2
+colors:
+  F: 255
+  L: 16711680
+  R: 32768
+
+
+****** INITIAL CONFIGURATIONS ******
+grid9x9:infinite-grid[11,11,1],0
+...........
+.WWWWWWWWW.
+.W.......W.
+.W.......W.
+.W.......W.
+.W.......W.
+.W.......W.
+.W.RF....W.
+.W.......W.
+.WWWWWWWWW.
+...........
+
+grid9x9_2:infinite-grid[11,11,1],0
+...........
+.WWWWWWWWW.
+.W.......W.
+.W.R.....W.
+.W.F.....W.
+.W.......W.
+.W.......W.
+.W.......W.
+.W.......W.
+.WWWWWWWWW.
+...........
+
+grid9x9_3:infinite-grid[11,11,1],0
+...........
+.WWWWWWWWW.
+.W.......W.
+.W.......W.
+.W.......W.
+.W.......W.
+.W.......W.
+.W.......W.
+.W....FL.W.
+.WWWWWWWWW.
+...........
+
+grid9x9_4:infinite-grid[11,11,1],0
+...........
+.WWWWWWWWW.
+.W.......W.
+.W.......W.
+.W.......W.
+.W.......W.
+.WF......W.
+.WL......W.
+.W.......W.
+.WWWWWWWWW.
+...........
+
+****** RULES ******
+@alias X {.,W,O,T,F,L,R}
+
+
+# New rule: 7
+ 
+ F 
+.F. -> back, L
+ . 
+
+# New rule: 14
+ 
+ F 
+.F. -> front, F
+ W 
+
+# New rule: 33
+ 
+ F 
+.FW -> left, R
+ . 
+
+# New rule: 38
+ 
+ F 
+WF. -> front, R
+ . 
+
+# New rule: 63
+ 
+ L 
+.F. -> front, F
+ . 
+
+# New rule: 88
+ 
+ L 
+.FW -> front, F
+ . 
+
+# New rule: 111
+ 
+ L 
+.FW -> front, L
+ W 
+
+# New rule: 126
+ 
+ R 
+.F. -> front, F
+ . 
+
+# New rule: 153
+ 
+ R 
+.FW -> front, R
+ . 
+
+# New rule: 169
+ 
+ R 
+WF. -> back, L
+ . 
+
+# New rule: 196
+ 
+ F 
+.L. -> back, L
+ . 
+
+# New rule: 206
+ 
+ F 
+.L. -> right, F
+ W 
+
+# New rule: 232
+ 
+ F 
+WL. -> back, L
+ . 
+
+# New rule: 248
+ 
+ F 
+WL. -> right, L
+ W 
+
+# New rule: 277
+ 
+ L 
+.LW -> front, F
+ . 
+
+# New rule: 291
+ 
+ L 
+WL. -> right, F
+ . 
+
+# New rule: 322
+ 
+ R 
+.L. -> back, L
+ . 
+
+# New rule: 386
+ 
+ F 
+.R. -> back, R
+ . 
+
+# New rule: 397
+ 
+ F 
+.R. -> right, R
+ W 
+
+# New rule: 418
+ 
+ F 
+WR. -> right, L
+ . 
+
+# New rule: 425
+ 
+ F 
+.RW -> front, F
+ W 
+
+# New rule: 436
+ 
+ F 
+WR. -> right, F
+ W 
+
+# New rule: 455
+ 
+ L 
+.R. -> front, F
+ W 
+
+# New rule: 512
+ 
+ R 
+.R. -> back, R
+ . 
+
+# New rule: 518
+ 
+ R 
+.R. -> front, F
+ W 
+

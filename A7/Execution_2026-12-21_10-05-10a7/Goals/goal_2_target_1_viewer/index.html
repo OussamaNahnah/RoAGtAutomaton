@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Position Viewer — Goal 2 Target 1</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet" />
+    <style>
+      body { background-color: #f0f2f5; font-family: "Inter", sans-serif; }
+      .container { max-width: 1400px; }
+      .canvas-wrapper {
+        background-color: #fff;
+        border-radius: 12px;
+        padding: 1rem;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        transition: transform 0.2s ease-in-out;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+      }
+      .canvas-wrapper:hover { transform: translateY(-4px); }
+      canvas { width: 100%; height: auto; border-radius: 8px; background-color: #fdfdfd; }
+      .execution-title { font-weight: 500; color: #495057; font-size: 1.05rem; }
+      #executionCount {
+        background: white; padding: 8px 15px;
+        border: 1px solid #dee2e6; border-radius: 8px;
+        font-weight: 500; font-size: 1.05rem; color: #495057; white-space: nowrap;
+      }
+      .header-controls {
+        padding: 1rem 1.5rem; background-color: #ffffff;
+        border-radius: 12px; margin-bottom: 1.5rem;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+      }
+      #q1-title { font-size: 1.4rem; font-weight: 700; color: #212529; }
+      .btn:disabled { opacity: 0.5; pointer-events: none; }
+      .parallel-rules-wrapper {
+        width: 100%; margin-top: 1rem; padding-top: 1rem;
+        border-top: 1px solid #e9ecef; font-size: 0.85rem;
+        color: #212529; word-wrap: break-word; text-align: left;
+      }
+      #pagination-bar {
+        display: flex; align-items: center; justify-content: center;
+        gap: 8px; padding: 8px 0 16px; flex-wrap: wrap;
+      }
+      #pagination-bar button {
+        padding: 4px 14px; border: 1px solid #adb5bd; border-radius: 4px;
+        background: #fff; cursor: pointer; font-size: 0.9em; transition: background 0.15s;
+      }
+      #pagination-bar button:hover:not(:disabled) { background: #e9ecef; }
+      #pagination-bar button:disabled { opacity: 0.45; cursor: not-allowed; }
+      #pagination-bar select {
+        padding: 4px 8px; border: 1px solid #adb5bd; border-radius: 4px;
+        font-size: 0.9em; background: #fff;
+      }
+      #page-info { font-size: 0.9em; color: #495057; white-space: nowrap; }
+      #loading-overlay {
+        display: none; position: fixed; inset: 0;
+        background: rgba(255,255,255,0.7); z-index: 9999;
+        align-items: center; justify-content: center; font-size: 1.4rem;
+        font-weight: 600; color: #495057;
+      }
+      #loading-overlay.active { display: flex; }
+    </style>
+  </head>
+  <body>
+    <div id="loading-overlay">Loading executions...</div>
+
+    <div class="container mt-4">
+      <div class="row header-controls align-items-center gy-3">
+        <div class="col-md-6 text-center text-md-start">
+          <h2 class="mb-0" id="q1-title">Position Viewer &mdash; Goal 2 Target 1</h2>
+        </div>
+        <div class="col-md-6">
+          <div class="d-flex justify-content-center justify-content-md-end align-items-center gap-2 flex-wrap">
+            <div id="executionCount" class="me-2">0 executions</div>
+            <div class="btn-group" role="group">
+              <button id="previousAll" class="btn btn-outline-secondary" title="Previous step all">
+                <i class="bi bi-skip-backward-fill"></i>
+              </button>
+              <button id="pauseResumeAll" class="btn btn-outline-secondary" title="Pause/Resume all">
+                <i class="bi bi-play-fill"></i>
+              </button>
+              <button id="nextAll" class="btn btn-outline-secondary" title="Next step all">
+                <i class="bi bi-skip-forward-fill"></i>
+              </button>
+            </div>
+            <button id="replayAll" class="btn btn-outline-primary" title="Replay all">
+              <i class="bi bi-arrow-clockwise"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div id="pagination-bar">
+        <label for="per-page-select" style="font-size:0.9em;margin:0;">Per page:</label>
+        <select id="per-page-select">
+          <option value="10">10</option>
+          <option value="25">25</option>
+          <option value="50">50</option>
+          <option value="100" selected>100</option>
+        </select>
+        <button id="btn-first">&#171; First</button>
+        <button id="btn-prev">&#8249; Prev</button>
+        <span id="page-info">Page 1 of 1</span>
+        <button id="btn-next">Next &#8250;</button>
+        <button id="btn-last">Last &#187;</button>
+      </div>
+
+      <div class="row justify-content-center" id="canvasContainer"></div>
+    </div>
+
+    <script src="data.js"></script>
+    <script>
+      const meta        = window.VIEWER_META;
+      const CHUNK_SIZE  = meta.chunkSize;
+      const TOTAL       = meta.totalExecutions;
+      const CHUNK_COUNT = meta.chunkCount;
+      const chunkCache  = {};
+      let currentPage   = 1;
+      let perPage       = 100;
+      let animations    = {};
+
+      const canvasContainer = document.getElementById("canvasContainer");
+      const execCountEl     = document.getElementById("executionCount");
+      const pageInfoEl      = document.getElementById("page-info");
+      const perPageSel      = document.getElementById("per-page-select");
+      const btnFirst        = document.getElementById("btn-first");
+      const btnPrev         = document.getElementById("btn-prev");
+      const btnNext         = document.getElementById("btn-next");
+      const btnLast         = document.getElementById("btn-last");
+      const loadingOverlay  = document.getElementById("loading-overlay");
+
+      execCountEl.textContent = TOTAL + " execution" + (TOTAL === 1 ? "" : "s");
+
+      function totalPages() {
+        return Math.max(1, Math.ceil(TOTAL / perPage));
+      }
+
+      function updatePaginationUI() {
+        const tp = totalPages();
+        pageInfoEl.textContent = "Page " + currentPage + " of " + tp + " (" + TOTAL + " total)";
+        btnFirst.disabled = currentPage <= 1;
+        btnPrev.disabled  = currentPage <= 1;
+        btnNext.disabled  = currentPage >= tp;
+        btnLast.disabled  = currentPage >= tp;
+      }
+
+      btnFirst.addEventListener("click", function() { currentPage = 1; loadAndRenderPage(); });
+      btnPrev.addEventListener("click",  function() { if (currentPage > 1) { currentPage--; loadAndRenderPage(); } });
+      btnNext.addEventListener("click",  function() { if (currentPage < totalPages()) { currentPage++; loadAndRenderPage(); } });
+      btnLast.addEventListener("click",  function() { currentPage = totalPages(); loadAndRenderPage(); });
+      perPageSel.addEventListener("change", function() { perPage = parseInt(perPageSel.value, 10); currentPage = 1; loadAndRenderPage(); });
+
+      function loadChunk(chunkIdx) {
+        if (chunkCache[chunkIdx]) return Promise.resolve(chunkCache[chunkIdx]);
+        return new Promise(function(resolve, reject) {
+          var old = document.getElementById("chunk-script-" + chunkIdx);
+          if (old) old.remove();
+          var script = document.createElement("script");
+          script.id  = "chunk-script-" + chunkIdx;
+          script.src = "chunk_" + chunkIdx + ".js?_=" + Date.now();
+          script.onload = function() {
+            var data = window.VIEWER_CHUNK;
+            chunkCache[chunkIdx] = data;
+            resolve(data);
+          };
+          script.onerror = function() { reject(new Error("Failed to load chunk " + chunkIdx)); };
+          document.head.appendChild(script);
+        });
+      }
+
+      function chunkIdxFor(i) { return Math.floor(i / CHUNK_SIZE); }
+      function localIdxFor(i)  { return i % CHUNK_SIZE; }
+
+      async function loadAndRenderPage() {
+        var pageStart = (currentPage - 1) * perPage;
+        var pageEnd   = Math.min(pageStart + perPage, TOTAL);
+        var neededChunks = new Set();
+        for (var i = pageStart; i < pageEnd; i++) {
+          neededChunks.add(chunkIdxFor(i));
+        }
+        loadingOverlay.classList.add("active");
+        try {
+          await Promise.all(Array.from(neededChunks).map(loadChunk));
+        } catch (err) {
+          console.error(err);
+          loadingOverlay.classList.remove("active");
+          return;
+        }
+        var pagePositions  = [];
+        var pageExecutions = [];
+        for (var i = pageStart; i < pageEnd; i++) {
+          var ci   = chunkIdxFor(i);
+          var li   = localIdxFor(i);
+          var data = chunkCache[ci];
+          pagePositions.push(data.positions[li]);
+          pageExecutions.push(data.executions[li]);
+        }
+        renderPage(pagePositions, pageExecutions, pageStart);
+        updatePaginationUI();
+        loadingOverlay.classList.remove("active");
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+
+      // Color map is loaded from data.js via window.VIEWER_META.simColors
+      var simColors = meta.simColors || {};
+
+
+      function renderPage(positions, executions, globalOffset) {
+        Object.values(animations).forEach(function(a) { clearTimeout(a.timeoutId); });
+        animations = {};
+        canvasContainer.innerHTML = "";
+        positions.forEach(function(sequence, localIdx) {
+          var globalIdx = globalOffset + localIdx;
+          var ctx = createCanvas(localIdx, globalIdx);
+          var execs = executions[localIdx] || [];
+          animations[localIdx] = {
+            timeoutId: null, currentFrame: 0, isPaused: true,
+            sequence: sequence, executions: execs, ctx: ctx
+          };
+          if (sequence && sequence.length > 0) {
+            drawFrame(ctx, sequence[0]);
+            updateStepInfo(localIdx);
+          }
+          updatePauseButtonIcon(localIdx, true);
+          updateButtonStates(localIdx);
+          updateParallelRulesHighlight(localIdx, 0);
+        });
+      }
+
+      function createCanvas(localIdx, globalIdx) {
+        var col = document.createElement("div");
+        col.className = "col-12 col-md-6 col-lg-4 mb-4";
+        var wrapper = document.createElement("div");
+        wrapper.className = "canvas-wrapper";
+        var cardHeader = document.createElement("div");
+        cardHeader.className = "d-flex justify-content-between align-items-center w-100 mb-3";
+        var titleContainer = document.createElement("div");
+        titleContainer.className = "d-flex flex-column";
+        var title = document.createElement("h5");
+        title.className = "execution-title m-0";
+        title.textContent = "Execution " + (globalIdx + 1);
+        var stepInfo = document.createElement("small");
+        stepInfo.className = "text-muted";
+        stepInfo.id = "step-info-" + localIdx;
+        stepInfo.textContent = "Step 0/0";
+        titleContainer.appendChild(title);
+        titleContainer.appendChild(stepInfo);
+        cardHeader.appendChild(titleContainer);
+        var allControls = document.createElement("div");
+        allControls.className = "d-flex align-items-center";
+        var btnGroup = document.createElement("div");
+        btnGroup.className = "btn-group";
+        var prevBtn = document.createElement("button");
+        prevBtn.className = "btn btn-sm btn-outline-secondary";
+        prevBtn.id = "prev-btn-" + localIdx;
+        prevBtn.innerHTML = '<i class="bi bi-skip-backward-fill"></i>';
+        (function(idx) { prevBtn.addEventListener("click", function() { stepFrame(idx, -1); }); })(localIdx);
+        var pauseBtn = document.createElement("button");
+        pauseBtn.className = "btn btn-sm btn-outline-secondary";
+        pauseBtn.id = "pause-btn-" + localIdx;
+        pauseBtn.innerHTML = '<i class="bi bi-play-fill"></i>';
+        (function(idx) { pauseBtn.addEventListener("click", function() { togglePause(idx); }); })(localIdx);
+        var nextBtn = document.createElement("button");
+        nextBtn.className = "btn btn-sm btn-outline-secondary";
+        nextBtn.id = "next-btn-" + localIdx;
+        nextBtn.innerHTML = '<i class="bi bi-skip-forward-fill"></i>';
+        (function(idx) { nextBtn.addEventListener("click", function() { stepFrame(idx, 1); }); })(localIdx);
+        var replayBtn = document.createElement("button");
+        replayBtn.className = "btn btn-sm btn-outline-primary ms-2";
+        replayBtn.innerHTML = '<i class="bi bi-arrow-clockwise"></i>';
+        (function(idx) { replayBtn.addEventListener("click", function() { replayAnimation(idx); }); })(localIdx);
+        btnGroup.appendChild(prevBtn);
+        btnGroup.appendChild(pauseBtn);
+        btnGroup.appendChild(nextBtn);
+        allControls.appendChild(btnGroup);
+        allControls.appendChild(replayBtn);
+        cardHeader.appendChild(allControls);
+        wrapper.appendChild(cardHeader);
+        var canvas = document.createElement("canvas");
+        canvas.id = "canvas-" + localIdx;
+        wrapper.appendChild(canvas);
+        var rulesWrapper = document.createElement("div");
+        rulesWrapper.className = "parallel-rules-wrapper";
+        rulesWrapper.id = "parallel-rules-list-" + localIdx;
+        rulesWrapper.innerHTML = '<span class="text-muted">Compatible Parallel Rules:</span> <span class="fw-bold">...</span>';
+        wrapper.appendChild(rulesWrapper);
+        col.appendChild(wrapper);
+        canvasContainer.appendChild(col);
+        return canvas.getContext("2d");
+      }
+
+      function drawGrid(ctx, size, scale, offset) {
+        ctx.strokeStyle = "#e9ecef";
+        ctx.lineWidth = 1;
+        ctx.setLineDash([4, 4]);
+        for (var i = -5; i <= 5; i++) {
+          if (i === 0) continue;
+          ctx.beginPath(); ctx.moveTo(offset + i * scale, 0); ctx.lineTo(offset + i * scale, size); ctx.stroke();
+          ctx.beginPath(); ctx.moveTo(0, offset - i * scale); ctx.lineTo(size, offset - i * scale); ctx.stroke();
+        }
+        ctx.setLineDash([]);
+      }
+
+      function drawFrame(ctx, points) {
+        var canvas = ctx.canvas;
+        if (canvas.width !== canvas.clientWidth) {
+          canvas.width  = canvas.clientWidth || 300;
+          canvas.height = canvas.clientWidth || 300;
+        }
+        var size = canvas.width;
+        if (size === 0) return;
+        var offset = size / 2;
+        var scale  = size / 10;
+        ctx.clearRect(0, 0, size, size);
+        drawGrid(ctx, size, scale, offset);
+        var xw = meta.xWall, yw = meta.yWall;
+        if (xw !== null) {
+          ctx.strokeStyle = "#000000"; ctx.lineWidth = 4; ctx.setLineDash([]);
+          ctx.beginPath(); ctx.moveTo(offset + xw * scale, 0); ctx.lineTo(offset + xw * scale, size); ctx.stroke();
+        }
+        if (yw !== null) {
+          ctx.strokeStyle = "#000000"; ctx.lineWidth = 4; ctx.setLineDash([]);
+          ctx.beginPath(); ctx.moveTo(0, offset - yw * scale); ctx.lineTo(size, offset - yw * scale); ctx.stroke();
+        }
+        ctx.strokeStyle = "#adb5bd"; ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.moveTo(offset, 0); ctx.lineTo(offset, size);
+        ctx.moveTo(0, offset); ctx.lineTo(size, offset);
+        ctx.stroke();
+        (points || []).forEach(function(pt) {
+          var color = pt[0], x = pt[1], y = pt[2];
+          var isObs = (color === 'O' || color === 'T' || color === 'W');
+          ctx.fillStyle = simColors[color] || (color === 'O' ? '#FFA500' : color === 'T' ? '#808080' : color === 'W' ? '#000000' : "black");
+          ctx.beginPath();
+          var r = isObs ? size * 0.024 : size * 0.02;
+          ctx.arc(offset + x * scale, offset - y * scale, r, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.strokeStyle = "#212529";
+          ctx.lineWidth = isObs ? 1.5 : 1;
+          ctx.stroke();
+          if (isObs) {
+            ctx.fillStyle = "#ffffff";
+            ctx.font = "bold " + Math.max(8, Math.round(size * 0.022)) + "px sans-serif";
+            ctx.textAlign = "center";
+            ctx.textBaseline = "middle";
+            ctx.fillText(color, offset + x * scale, offset - y * scale);
+          }
+        });
+      }
+
+      function animationStep(idx, immediate) {
+        var anim = animations[idx];
+        if (!anim || anim.isPaused) return;
+        if (anim.currentFrame < anim.sequence.length) {
+          drawFrame(anim.ctx, anim.sequence[anim.currentFrame]);
+          updateButtonStates(idx);
+          updateStepInfo(idx);
+          anim.currentFrame++;
+          anim.timeoutId = setTimeout(function() { animationStep(idx, false); }, immediate ? 0 : 1000);
+        } else {
+          anim.isPaused = true;
+          anim.currentFrame = 0;
+          drawFrame(anim.ctx, anim.sequence[0]);
+          updatePauseButtonIcon(idx, true);
+          updateButtonStates(idx);
+          updateStepInfo(idx);
+        }
+      }
+
+      function replayAnimation(idx) {
+        var anim = animations[idx];
+        if (!anim) return;
+        clearTimeout(anim.timeoutId);
+        anim.currentFrame = 0;
+        anim.isPaused = false;
+        updatePauseButtonIcon(idx, false);
+        animationStep(idx, true);
+      }
+
+      function togglePause(idx) {
+        var anim = animations[idx];
+        if (!anim) return;
+        if (anim.isPaused) {
+          anim.isPaused = false;
+          updatePauseButtonIcon(idx, false);
+          if (anim.currentFrame >= anim.sequence.length) anim.currentFrame = 0;
+          animationStep(idx, true);
+        } else {
+          anim.isPaused = true;
+          clearTimeout(anim.timeoutId);
+          updatePauseButtonIcon(idx, true);
+          if (anim.currentFrame > 0) anim.currentFrame--;
+          updateButtonStates(idx);
+          updateStepInfo(idx);
+        }
+      }
+
+      function stepFrame(idx, dir) {
+        var anim = animations[idx];
+        if (!anim) return;
+        if (!anim.isPaused) {
+          anim.isPaused = true;
+          clearTimeout(anim.timeoutId);
+          updatePauseButtonIcon(idx, true);
+        }
+        if (anim.currentFrame >= anim.sequence.length) anim.currentFrame = anim.sequence.length - 1;
+        var nf = anim.currentFrame + dir;
+        if (nf >= 0 && nf < anim.sequence.length) {
+          anim.currentFrame = nf;
+          drawFrame(anim.ctx, anim.sequence[nf]);
+          updateButtonStates(idx);
+          updateStepInfo(idx);
+        }
+      }
+
+      document.getElementById("replayAll").addEventListener("click", function() {
+        Object.keys(animations).forEach(function(i) { replayAnimation(parseInt(i)); });
+        updateGlobalPauseResumeIcon(false);
+      });
+
+      document.getElementById("pauseResumeAll").addEventListener("click", function() {
+        var hasRunning = Object.values(animations).some(function(a) { return a && !a.isPaused; });
+        Object.keys(animations).forEach(function(i) {
+          var anim = animations[i];
+          if (!anim) return;
+          if (hasRunning && !anim.isPaused) {
+            anim.isPaused = true;
+            clearTimeout(anim.timeoutId);
+            if (anim.currentFrame > 0) anim.currentFrame--;
+            updatePauseButtonIcon(parseInt(i), true);
+            updateButtonStates(parseInt(i));
+            updateStepInfo(parseInt(i));
+          } else if (!hasRunning && anim.isPaused) {
+            anim.isPaused = false;
+            updatePauseButtonIcon(parseInt(i), false);
+            if (anim.currentFrame >= anim.sequence.length) anim.currentFrame = 0;
+            animationStep(parseInt(i), true);
+          }
+        });
+        updateGlobalPauseResumeIcon(hasRunning);
+      });
+
+      document.getElementById("previousAll").addEventListener("click", function() {
+        Object.keys(animations).forEach(function(i) { stepFrame(parseInt(i), -1); });
+      });
+
+      document.getElementById("nextAll").addEventListener("click", function() {
+        Object.keys(animations).forEach(function(i) { stepFrame(parseInt(i), 1); });
+      });
+
+      document.addEventListener("keydown", function(e) {
+        if (e.key === "ArrowRight") { e.preventDefault(); Object.keys(animations).forEach(function(i) { stepFrame(parseInt(i), 1); }); }
+        if (e.key === "ArrowLeft")  { e.preventDefault(); Object.keys(animations).forEach(function(i) { stepFrame(parseInt(i), -1); }); }
+      });
+
+      function updateGlobalPauseResumeIcon(isPaused) {
+        var btn = document.getElementById("pauseResumeAll");
+        if (btn) {
+          btn.innerHTML = isPaused ? '<i class="bi bi-play-fill"></i>' : '<i class="bi bi-pause-fill"></i>';
+          btn.title = isPaused ? "Resume All" : "Pause All";
+        }
+      }
+
+      function updatePauseButtonIcon(idx, isPaused) {
+        var btn = document.getElementById("pause-btn-" + idx);
+        if (btn) btn.innerHTML = isPaused ? '<i class="bi bi-play-fill"></i>' : '<i class="bi bi-pause-fill"></i>';
+      }
+
+      function updateButtonStates(idx) {
+        var anim = animations[idx];
+        if (!anim) return;
+        var prev = document.getElementById("prev-btn-" + idx);
+        var next = document.getElementById("next-btn-" + idx);
+        if (prev) prev.disabled = anim.currentFrame <= 0;
+        if (next) next.disabled = anim.currentFrame >= anim.sequence.length - 1;
+      }
+
+      function updateStepInfo(idx) {
+        var anim = animations[idx];
+        if (!anim) return;
+        var el = document.getElementById("step-info-" + idx);
+        if (el) el.textContent = "Step " + anim.currentFrame + "/" + (anim.sequence.length - 1);
+        updateParallelRulesHighlight(idx, anim.currentFrame);
+      }
+
+      function updateParallelRulesHighlight(idx, frame) {
+        var el = document.getElementById("parallel-rules-list-" + idx);
+        if (!el) return;
+        var anim = animations[idx];
+        var rules = (anim && anim.executions) ? anim.executions : [];
+        if (rules.length === 0) {
+          el.innerHTML = '<span class="text-muted">Compatible Parallel Rules:</span> <span class="fw-bold">N/A</span>';
+          return;
+        }
+        var html = rules.map(function(r, i) {
+          return i === frame ? '<strong class="text-primary">' + r + '</strong>' : r.toString();
+        }).join(", ");
+        el.innerHTML = '<span class="text-muted">Compatible Parallel Rules:</span> <span class="fw-bold">' + html + '</span>';
+      }
+
+      document.addEventListener("DOMContentLoaded", function() {
+        if (TOTAL > 0) loadAndRenderPage();
+        else updatePaginationUI();
+      });
+    </script>
+  </body>
+</html>
